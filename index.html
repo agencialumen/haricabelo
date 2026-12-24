@@ -73,13 +73,20 @@
             aria-label="Consultar no WhatsApp a oferta Pague 1 e Leve 2"
             aria-hidden="false"
           >
-            <img
-              src="assets/banner-colecao.webp"
-              alt="FioLovers: pague 1 e leve 2 em cabelos 100% humanos de todos os tipos."
-              width="2048"
-              height="512"
-              fetchpriority="high"
-            />
+            <picture>
+              <source
+                media="(max-width: 600px)"
+                srcset="assets/banner-colecao-mobile.webp"
+                type="image/webp"
+              />
+              <img
+                src="assets/banner-colecao.webp"
+                alt="FioLovers: pague 1 e leve 2 em cabelos 100% humanos de todos os tipos."
+                width="2048"
+                height="512"
+                fetchpriority="high"
+              />
+            </picture>
           </a>
           <a
             class="carousel-slide"
@@ -90,13 +97,20 @@
             aria-hidden="true"
             inert
           >
-            <img
-              src="assets/banner-oferta.webp"
-              alt="FioLovers: cabelos 100% humanos de todos os tipos, consulte pelo WhatsApp."
-              width="2048"
-              height="512"
-              loading="lazy"
-            />
+            <picture>
+              <source
+                media="(max-width: 600px)"
+                srcset="assets/banner-oferta-mobile.webp"
+                type="image/webp"
+              />
+              <img
+                src="assets/banner-oferta.webp"
+                alt="FioLovers: cabelos 100% humanos de todos os tipos, consulte pelo WhatsApp."
+                width="2048"
+                height="512"
+                loading="lazy"
+              />
+            </picture>
           </a>
         </div>
         <button class="carousel-arrow carousel-previous" type="button" aria-label="Banner anterior">
