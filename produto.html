@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Conheça os detalhes, opções e especificações dos cabelos FioLovers." />
+    <meta name="theme-color" content="#f8f6f0" />
+    <title>Detalhes do produto | FioLovers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="produto.css" />
+    <script src="produto.js" defer></script>
+  </head>
+  <body class="product-page">
+    <div class="announcement">Frete grátis para todo o Brasil <span aria-hidden="true">·</span> Cabelos 100% humanos</div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#inicio" aria-label="FioLovers, início">
+        <img src="logo.png" alt="FioLovers" />
+      </a>
+      <button
+        class="menu-toggle icon-button"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Navegação principal">
+        <a href="index.html#inicio">Início</a>
+        <a href="index.html#catalogo">Cabelos</a>
+        <a href="index.html#como-comprar">Como comprar</a>
+        <a href="index.html#nosso-cuidado">Nosso cuidado</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-button account-link" href="index.html#contato" aria-label="Fale com uma consultora">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5" /><path d="M5.5 20a6.5 6.5 0 0 1 13 0" /></svg>
+        </a>
+        <a class="icon-button bag-link" href="index.html#catalogo" aria-label="Ver catálogo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z" /><path d="M9 9V6a3 3 0 0 1 6 0v3" /></svg>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <p class="product-error" role="status" hidden>
+        Não encontramos esse produto. <a href="index.html#catalogo">Voltar ao catálogo</a>
+      </p>
+      <div class="product-content" hidden>
+        <nav class="breadcrumbs" aria-label="Trilha de navegação">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">›</span>
+          <a href="index.html#catalogo">Cabelos naturais</a>
+          <span aria-hidden="true">›</span>
+          <span class="breadcrumb-product"></span>
+        </nav>
+
+        <section class="product-detail" aria-labelledby="product-name">
+          <div class="product-gallery">
+            <div class="gallery-main">
+              <img class="gallery-main-image" src="" alt="" fetchpriority="high" />
+              <span class="gallery-caption" aria-live="polite"></span>
+            </div>
+            <div class="gallery-thumbnails" role="group" aria-label="Imagens do produto"></div>
+          </div>
+
+          <div class="product-purchase">
+            <p class="eyebrow">Cabelo 100% humano <span aria-hidden="true">·</span> Selecionado</p>
+            <h1 id="product-name"></h1>
+            <p class="product-intro"></p>
+            <p class="detail-price"></p>
+            <p class="installments">O valor varia conforme o comprimento e a quantidade escolhidos.</p>
+            <div class="detail-divider"></div>
+
+            <fieldset class="option-group">
+              <legend>Comprimento:</legend>
+              <div class="option-list length-options"></div>
+            </fieldset>
+            <fieldset class="option-group">
+              <legend>Quantidade / Peso:</legend>
+              <div class="option-list weight-options"></div>
+            </fieldset>
+
+            <a class="button button-dark whatsapp-order" href="#" target="_blank" rel="noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.7a8.4 8.4 0 0 1-12.4 7.4L3 20l.9-4.9a8.4 8.4 0 1 1 16.6-3.4Z" /><path d="M8.5 8.3c.2-.5.4-.5.7-.5h.5c.2 0 .4 0 .5.4l.7 1.7c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4 0 .6.5.8 1.2 1.4 2 1.8.3.1.5.1.7-.1l.7-.8c.2-.2.4-.2.7-.1l1.6.8c.3.1.4.3.4.5 0 .3-.2 1.3-.8 1.7-.5.4-1.2.6-2 .4-1.1-.2-2.4-.9-3.7-2.1-1.1-1-1.9-2.3-2.1-3.2-.2-.8 0-1.6.4-2.1Z" /></svg>
+              Consultar preço pelo WhatsApp
+            </a>
+            <p class="contact-note">Fale com nossa equipe para consultar a disponibilidade e tirar dúvidas.</p>
+
+            <div class="detail-divider"></div>
+            <div class="specifications">
+              <h2>Especificações do cabelo</h2>
+              <ul class="specification-list"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="detail-care">
+          <div>
+            <p class="eyebrow">Sua escolha, do seu jeito</p>
+            <h2>Uma textura para você</h2>
+          </div>
+          <p class="detail-care-copy"></p>
+          <a href="index.html#contato">Precisa de ajuda para escolher? <span aria-hidden="true">↗</span></a>
+        </section>
+      </div>
+    </main>
+
+    <section class="benefits detail-benefits" aria-label="Benefícios FioLovers">
+      <div class="benefit">
+        <span class="benefit-icon" aria-hidden="true">✳</span>
+        <div><h3>100% humano</h3><p>Cabelos selecionados com cuidado</p></div>
+      </div>
+      <div class="benefit">
+        <span class="benefit-icon" aria-hidden="true">⌂</span>
+        <div><h3>Envio garantido</h3><p>Entrega segura em todo o Brasil</p></div>
+      </div>
+      <div class="benefit">
+        <span class="benefit-icon" aria-hidden="true">◉</span>
+        <div><h3>Atendimento especial</h3><p>Ajuda personalizada para escolher</p></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand footer-brand" href="index.html#inicio" aria-label="FioLovers, início">
+          <img src="logo.png" alt="FioLovers" />
+        </a>
+        <p>Cabelos naturais para realçar a sua beleza.</p>
+      </div>
+      <div class="footer-contact">
+        <p>Quer ajuda para escolher?</p>
+        <a href="index.html#contato">Fale com uma consultora <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="copyright">© 2026 FioLovers. Todos os direitos reservados.</p>
+    </footer>
+  </body>
+</html>
